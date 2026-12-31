@@ -9,11 +9,9 @@
 
 - 💬 Ask me about **everything your want to ask**
 
-- 📫 How to reach me **lucisu0720@hotmail.com**
+- 📫 How to reach me **h.kiyama0720@gmail.com**
 
 - 🔑 GPG primary key fingerprint `4DAC 236B 54F8 5FF0 8915 6FE2 3E46 36FC 3235 E55A`
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=harumikiyama&show_icons=true" alt="harumikiyama" /></p>
 
 
 <!--START_SECTION:waka-->
